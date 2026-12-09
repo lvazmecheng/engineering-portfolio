@@ -1,0 +1,96 @@
+# ==========================================
+# Python & Virtual Environments
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+.venv/
+engpy.venv
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ==========================================
+# MATLAB
+# ==========================================
+*.asv
+*.m~
+*.mlapp~
+*.slxc
+*.autosave
+slprj/
+*_ert_rtw/
+*_grt_rtw/
+
+# ==========================================
+# CAD: FreeCAD & SolidWorks
+# ==========================================
+# FreeCAD backups & temporary files
+*.FCStd1
+*.FCStd2
+*.FCStd~
+*.FCBak
+
+# SolidWorks lock & backup files
+~$*
+*.SLDPRT.bak
+*.SLDASM.bak
+*.SLDDRW.bak
+*.bak
+
+# ==========================================
+# CFD / FEA: OpenFOAM & ANSYS
+# ==========================================
+# OpenFOAM parallel partitions, post-processing & log dumps
+processor*/
+postProcessing/
+dynamicCode/
+*.OpenFOAM
+log.*
+!log.template
+
+# OpenFOAM numeric time-step result folders (keeps 0/, constant/, system/)
+# Uncomment the lines below if you store OpenFOAM cases directly in simulation/
+# [1-9]*/
+# 0.[0-9]*/
+# -[0-9]*/
+
+# ANSYS / Fluent / Mechanical heavy binary & temporary files
+*.cas.h5
+*.dat.h5
+*.cas.gz
+*.dat.gz
+*.rst
+*.rth
+*.rmg
+*.esav
+*.osav
+*.full
+*.db
+*.dbb
+*.err
+*.out
+*.log
+*.trn
+*.lock
+*_files/dp*/
+*.wbpj.bak
+
+# ==========================================
+# IDEs & OS Files (PyCharm, Linux, macOS, Windows)
+# ==========================================
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
